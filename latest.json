@@ -1,0 +1,6 @@
+{
+  "versionCode": 98,
+  "versionName": "2.9.88",
+  "notes": "Recherche d'adresse sur la carte\n• Tape une adresse dans « Rechercher une station » : section « Adresses » (Lyon)\n• La carte se cadre sur l'adresse choisie avec un repère, stations autour visibles\n• Bandeau « Itinéraire » pour lancer un trajet vers ce point, ou effacer le repère",
+  "apk": "velovplus-2.9.88.apk"
+}
